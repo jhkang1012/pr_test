@@ -1,0 +1,72 @@
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="800" fill="url(#bgGrad)"/>
+  
+  <!-- Color Palette Circles -->
+  <g transform="translate(600, 400)">
+    <!-- Center large circle - Gold -->
+    <circle cx="0" cy="0" r="120" fill="#d4af37" opacity="0.9"/>
+    <circle cx="0" cy="0" r="100" fill="#f4e4b7" opacity="0.7"/>
+    
+    <!-- Surrounding circles -->
+    <!-- Red -->
+    <circle cx="-200" cy="-100" r="80" fill="#e74c3c" opacity="0.8"/>
+    <circle cx="-200" cy="-100" r="60" fill="#ff6b6b" opacity="0.6"/>
+    
+    <!-- Blue -->
+    <circle cx="200" cy="-100" r="80" fill="#3498db" opacity="0.8"/>
+    <circle cx="200" cy="-100" r="60" fill="#74b9ff" opacity="0.6"/>
+    
+    <!-- Green -->
+    <circle cx="-250" cy="120" r="80" fill="#2ecc71" opacity="0.8"/>
+    <circle cx="-250" cy="120" r="60" fill="#55efc4" opacity="0.6"/>
+    
+    <!-- Purple -->
+    <circle cx="0" cy="200" r="80" fill="#9b59b6" opacity="0.8"/>
+    <circle cx="0" cy="200" r="60" fill="#a29bfe" opacity="0.6"/>
+    
+    <!-- Orange -->
+    <circle cx="250" cy="120" r="80" fill="#e67e22" opacity="0.8"/>
+    <circle cx="250" cy="120" r="60" fill="#ffa502" opacity="0.6"/>
+    
+    <!-- Small accent circles -->
+    <circle cx="-100" cy="-200" r="40" fill="#f39c12" opacity="0.7"/>
+    <circle cx="100" cy="-200" r="40" fill="#1abc9c" opacity="0.7"/>
+    <circle cx="-150" cy="0" r="40" fill="#e84393" opacity="0.7"/>
+    <circle cx="150" cy="0" r="40" fill="#00b894" opacity="0.7"/>
+  </g>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.2">
+    <circle cx="100" cy="100" r="30" fill="#d4af37"/>
+    <circle cx="1100" cy="100" r="40" fill="#3498db"/>
+    <circle cx="100" cy="700" r="35" fill="#e74c3c"/>
+    <circle cx="1100" cy="700" r="45" fill="#2ecc71"/>
+  </g>
+  
+  <!-- Color bars -->
+  <g opacity="0.3">
+    <rect x="50" y="350" width="150" height="20" fill="#e74c3c" rx="10"/>
+    <rect x="50" y="380" width="180" height="20" fill="#3498db" rx="10"/>
+    <rect x="50" y="410" width="120" height="20" fill="#2ecc71" rx="10"/>
+    <rect x="50" y="440" width="160" height="20" fill="#d4af37" rx="10"/>
+    
+    <rect x="1000" y="350" width="150" height="20" fill="#9b59b6" rx="10"/>
+    <rect x="970" y="380" width="180" height="20" fill="#e67e22" rx="10"/>
+    <rect x="1030" y="410" width="120" height="20" fill="#1abc9c" rx="10"/>
+    <rect x="990" y="440" width="160" height="20" fill="#f39c12" rx="10"/>
+  </g>
+  
+  <!-- Text overlay -->
+  <text x="600" y="100" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#0a0a0a" opacity="0.2" text-anchor="middle">
+    COLOR HARMONY
+  </text>
+</svg>
+

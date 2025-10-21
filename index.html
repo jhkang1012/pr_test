@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="조명 기법으로 시청자에게 정확한 상품의 색상을 전달해주는 전문가">
+    <title>조명 & 컬러 전문가 - 개인 브랜딩</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="profile-image">
+                <img src="./assets/profile.jpg" alt="프로필 이미지">
+            </div>
+            <h1 class="hero-title">
+                조명 기법으로 시청자에게<br>
+                <span class="highlight">정확한 상품의 색상</span>을<br>
+                전달해주는 사람
+            </h1>
+            <p class="hero-subtitle">
+                빛과 색상의 전문가가 당신의 브랜드 가치를 높여드립니다
+            </p>
+            <button class="cta-button" id="ctaButton">
+                <span class="button-icon">☕</span>
+                커피챗 신청하기
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="main-content">
+        <!-- Topic 1: Light and Shadow -->
+        <section class="topic-section" id="topic1">
+            <div class="topic-container">
+                <div class="topic-visual">
+                    <img src="./assets/light-shadow.jpg" alt="빛과 그림자를 활용한 상품 촬영">
+                    <div class="topic-number">01</div>
+                </div>
+                <div class="topic-content">
+                    <h2 class="topic-title">그림자를 활용한 빛의 방향</h2>
+                    <p class="topic-description">
+                        조명 기법을 통한 <strong>빛의 방향 조절</strong> 및 <strong>그림자</strong>를 이용해 
+                        상품의 입체감과 질감을 극대화하는 노하우를 강조합니다. 
+                        정확한 조명 설정으로 상품의 본질을 시청자에게 전달합니다.
+                    </p>
+                    <ul class="topic-features">
+                        <li>✨ 입체감과 질감 극대화</li>
+                        <li>🎯 정확한 빛의 방향 설정</li>
+                        <li>🌟 그림자를 활용한 시각적 효과</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topic 2: Color Composition -->
+        <section class="topic-section reverse" id="topic2">
+            <div class="topic-container">
+                <div class="topic-visual">
+                    <img src="./assets/color-palette.jpg" alt="다양한 컬러를 활용한 상품 구성">
+                    <div class="topic-number">02</div>
+                </div>
+                <div class="topic-content">
+                    <h2 class="topic-title">컬러를 통한 풍부한 구성</h2>
+                    <p class="topic-description">
+                        <strong>적절한 컬러 활용</strong>으로 상품의 매력도를 높이고 
+                        시청자의 시선을 사로잡는 구성 방법을 설명합니다. 
+                        색상 이론과 실전 경험을 바탕으로 최적의 컬러 조합을 제시합니다.
+                    </p>
+                    <ul class="topic-features">
+                        <li>🎨 브랜드 아이덴티티 강화</li>
+                        <li>💫 시선을 사로잡는 컬러 조합</li>
+                        <li>🔆 상품 매력도 극대화</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contactSection">
+        <div class="contact-container">
+            <h2 class="contact-title">
+                함께 이야기 나눠봐요,<br>
+                <span class="highlight-gold">커피챗</span>
+            </h2>
+            <p class="contact-subtitle">
+                조명과 컬러에 대한 고민이 있으시다면 언제든 연락주세요
+            </p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">성함 및 소속 <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="홍길동 / ABC 컴퍼니"
+                        required
+                    >
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">연락받을 전화번호 <span class="required">*</span></label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="010-1234-5678"
+                        required
+                    >
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">문의내용</label>
+                    <textarea 
+                        id="message" 
+                        name="message" 
+                        rows="5"
+                        placeholder="문의하실 내용을 자유롭게 작성해주세요"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    <span class="button-icon">📧</span>
+                    문의하기
+                </button>
+            </form>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✓</div>
+                <h3>문의가 접수되었습니다!</h3>
+                <p>빠른 시일 내에 연락드리겠습니다.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2025 조명 & 컬러 전문가. All rights reserved.</p>
+            <p class="footer-tagline">빛으로 만드는 완벽한 색상</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
